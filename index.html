@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>My School</h2>
+    <a href="#" onclick="showPage('dashboard')">Dashboard</a>
+    <a href="#" onclick="showPage('students')">Students</a>
+    <a href="#" onclick="showPage('teachers')">Teachers</a>
+    <a href="#" onclick="showPage('classes')">Classes</a>
+</div>
+
+<div class="main">
+    <h1>School Management System</h1>
+
+    <section id="dashboard">
+        <h2>Dashboard</h2>
+        <div class="cards">
+            <div class="card">Students <h2 id="studentCount">0</h2></div>
+            <div class="card">Teachers <h2 id="teacherCount">0</h2></div>
+            <div class="card">Classes <h2 id="classCount">0</h2></div>
+        </div>
+    </section>
+
+    <section id="students" hidden>
+        <h2>Student Management</h2>
+        <input id="studentName" placeholder="Student Name">
+        <input id="studentGrade" placeholder="Grade">
+        <button onclick="addStudent()">Add Student</button>
+        <ul id="studentList"></ul>
+    </section>
+
+    <section id="teachers" hidden>
+        <h2>Teacher Management</h2>
+        <input id="teacherName" placeholder="Teacher Name">
+        <input id="teacherSubject" placeholder="Subject">
+        <button onclick="addTeacher()">Add Teacher</button>
+        <ul id="teacherList"></ul>
+    </section>
+
+    <section id="classes" hidden>
+        <h2>Class Management</h2>
+        <input id="className" placeholder="Class Name">
+        <button onclick="addClass()">Add Class</button>
+        <ul id="classList"></ul>
+    </section>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
